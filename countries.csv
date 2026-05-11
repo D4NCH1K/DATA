@@ -1,0 +1,235 @@
+country,population,gdp
+India,"1,476,625,576",0.87%
+China,"1,412,914,089",−0.22%
+United States,"349,035,494",0.51%
+Indonesia,"287,886,782",0.76%
+Pakistan,"259,299,791",1.6%
+Nigeria,"242,431,832",2.06%
+Brazil,"213,562,666",0.35%
+Bangladesh,"177,818,044",1.21%
+Russia,"143,394,458",−0.42%
+Ethiopia,"138,902,185",2.53%
+Mexico,"132,997,658",0.8%
+Japan,"122,427,731",−0.55%
+Egypt,"120,101,175",1.47%
+Philippines,"117,724,471",0.8%
+DR Congo,"116,452,162",3.21%
+Vietnam,"102,177,431",0.57%
+Iran,"93,168,497",0.81%
+Turkey,"87,926,082",0.27%
+Germany,"83,644,258",−0.51%
+Tanzania,"72,563,780",2.86%
+Thailand,"71,559,614",−0.08%
+United Kingdom,"69,931,528",0.55%
+France,"66,746,401",0.14%
+South Africa,"65,453,084",1.09%
+Italy,"58,926,166",−0.37%
+Kenya,"58,636,412",1.92%
+Myanmar,"55,184,819",0.61%
+Colombia,"53,936,226",0.96%
+Sudan,"53,282,719",3.14%
+Uganda,"52,761,469",2.68%
+South Korea,"51,600,388",−0.13%
+Algeria,"48,028,334",1.25%
+Iraq,"48,007,437",2.1%
+Spain,"47,850,793",−0.08%
+Argentina,"46,003,734",0.33%
+Afghanistan,"45,047,069",2.74%
+Yemen,"42,961,653",2.84%
+Canada,"40,467,728",0.85%
+Angola,"40,215,179",3.01%
+Ukraine,"39,535,849",1.43%
+Morocco,"38,762,441",0.86%
+Poland,"37,843,188",−0.78%
+Uzbekistan,"37,724,223",1.81%
+Mozambique,"36,639,851",2.83%
+Malaysia,"36,385,115",1.13%
+Ghana,"35,697,557",1.81%
+Saudi Arabia,"35,165,787",1.73%
+Peru,"34,922,148",1%
+Madagascar,"33,522,052",2.39%
+Côte d'Ivoire,"33,494,346",2.39%
+Cameroon,"30,640,817",2.55%
+Nepal,"29,629,410",0.04%
+Niger,"28,814,878",3.21%
+Venezuela,"28,633,711",0.41%
+Australia,"27,227,096",0.94%
+North Korea,"26,633,691",0.24%
+Syria,"26,472,497",3.33%
+Mali,"25,932,275",2.91%
+Burkina Faso,"24,601,700",2.19%
+Sri Lanka,"23,348,315",0.51%
+Taiwan,"23,011,292",−0.44%
+Malawi,"22,785,535",2.56%
+Zambia,"22,521,915",2.77%
+Chad,"21,560,380",2.65%
+Kazakhstan,"21,083,626",1.15%
+Somalia,"20,305,907",3.31%
+Chile,"19,945,850",0.43%
+Senegal,"19,366,548",2.3%
+Guatemala,"18,967,978",1.5%
+Romania,"18,800,605",−0.57%
+Netherlands,"18,448,775",0.56%
+Ecuador,"18,444,506",0.85%
+Cambodia,"18,051,219",1.14%
+Zimbabwe,"17,273,580",1.9%
+Guinea,"15,441,993",2.27%
+Benin,"15,170,419",2.4%
+Rwanda,"14,889,693",2.2%
+Burundi,"14,729,157",2.36%
+Bolivia,"12,749,291",1.33%
+South Sudan,"12,436,037",2.03%
+Tunisia,"12,415,138",0.54%
+Haiti,"12,037,506",1.1%
+Belgium,"11,774,642",0.14%
+Dominican Republic,"11,609,500",0.77%
+Jordan,"11,589,532",0.6%
+United Arab Emirates,"11,574,682",2.02%
+Honduras,"11,184,760",1.63%
+Tajikistan,"10,978,599",1.78%
+Papua New Guinea,"10,947,848",1.72%
+Cuba,"10,892,659",−0.41%
+Sweden,"10,701,047",0.42%
+Czech Republic (Czechia),"10,527,781",−0.77%
+Azerbaijan,"10,454,855",0.55%
+Portugal,"10,395,362",−0.16%
+Togo,"9,930,918",2.15%
+Greece,"9,897,115",−0.42%
+Israel,"9,647,689",1.37%
+Hungary,"9,585,818",−0.48%
+Austria,"9,107,266",−0.07%
+Switzerland,"9,007,798",0.45%
+Sierra Leone,"8,996,745",2.01%
+Belarus,"8,937,018",−0.67%
+Laos,"7,974,017",1.28%
+Turkmenistan,"7,736,632",1.55%
+Libya,"7,539,851",1.09%
+Kyrgyzstan,"7,400,465",1.45%
+Hong Kong,"7,378,602",−0.24%
+Nicaragua,"7,097,329",1.28%
+Paraguay,"7,095,279",1.17%
+Bulgaria,"6,667,659",−0.7%
+Serbia,"6,641,964",−0.7%
+Congo,"6,637,785",2.36%
+El Salvador,"6,391,253",0.4%
+Denmark,"6,023,520",0.35%
+Singapore,"5,905,748",0.6%
+Lebanon,"5,897,467",0.82%
+Liberia,"5,853,949",2.14%
+Central African Republic,"5,698,984",3.37%
+State of Palestine,"5,692,790",1.85%
+Oman,"5,671,458",3.22%
+Norway,"5,652,989",0.53%
+Finland,"5,621,739",−0.03%
+Mauritania,"5,461,319",2.75%
+Slovakia,"5,451,342",−0.43%
+Ireland,"5,356,950",0.92%
+New Zealand,"5,287,479",0.68%
+Costa Rica,"5,174,789",0.42%
+Kuwait,"5,102,773",1.53%
+Panama,"4,625,718",1.19%
+Croatia,"3,822,345",−0.67%
+Georgia,"3,804,642",−0.05%
+Eritrea,"3,682,669",2.1%
+Mongolia,"3,556,798",1.13%
+Uruguay,"3,382,537",−0.06%
+Puerto Rico,"3,222,688",−0.39%
+Qatar,"3,173,559",1.85%
+Namibia,"3,153,246",1.95%
+Bosnia and Herzegovina,"3,114,242",−0.82%
+Moldova,"2,961,253",−1.16%
+Armenia,"2,930,915",−0.73%
+Gambia,"2,884,079",2.2%
+Jamaica,"2,833,403",−0.13%
+Lithuania,"2,797,338",−1.16%
+Albania,"2,751,025",−0.74%
+Gabon,"2,647,399",2.09%
+Botswana,"2,603,388",1.61%
+Lesotho,"2,389,336",1.1%
+Guinea-Bissau,"2,297,808",2.15%
+Slovenia,"2,114,573",−0.12%
+Equatorial Guinea,"1,984,468",2.37%
+Latvia,"1,835,935",−0.95%
+North Macedonia,"1,804,063",−0.54%
+Bahrain,"1,675,572",1.96%
+Trinidad and Tobago,"1,513,268",0.14%
+Timor-Leste,"1,436,923",1.3%
+Cyprus,"1,382,334",0.84%
+Estonia,"1,331,062",−0.98%
+Eswatini,"1,269,859",1.09%
+Mauritius,"1,265,059",−0.25%
+Djibouti,"1,199,459",1.3%
+Fiji,"937,282",0.44%
+Comoros,"899,010",1.83%
+Réunion,"886,298",0.44%
+Solomon Islands,"858,288",2.34%
+Guyana,"840,890",0.59%
+Bhutan,"802,214",0.69%
+Macao,"723,188",0.16%
+Luxembourg,"687,448",1.03%
+Suriname,"645,256",0.84%
+Montenegro,"626,233",−1.03%
+Western Sahara,"610,813",1.65%
+Malta,"549,011",0.66%
+Maldives,"531,517",0.35%
+Cabo Verde,"529,630",0.44%
+Brunei,"469,775",0.74%
+Belize,"428,644",1.35%
+Bahamas,"404,628",0.4%
+Iceland,"402,329",1.02%
+Guadeloupe,"372,453",−0.36%
+Mayotte,"347,536",3.12%
+Vanuatu,"342,564",2.21%
+Martinique,"337,711",−0.8%
+French Guiana,"318,872",1.66%
+New Caledonia,"297,892",0.87%
+French Polynesia,"283,076",0.22%
+Barbados,"282,724",0.04%
+Sao Tome & Principe,"244,994",1.97%
+Samoa,"220,528",0.56%
+Curaçao,"185,440",−0.03%
+Saint Lucia,"180,488",0.19%
+Guam,"170,185",0.7%
+Kiribati,"138,445",1.43%
+Seychelles,"134,959",1.64%
+Grenada,"117,362",0.05%
+Micronesia,"114,183",0.44%
+Aruba,"108,164",0.02%
+Tonga,"103,291",−0.43%
+St. Vincent & Grenadines,"99,245",−0.68%
+Antigua and Barbuda,"94,626",0.44%
+Isle of Man,"84,055",−0.07%
+Andorra,"83,753",1.02%
+U.S. Virgin Islands,"83,400",−0.88%
+Cayman Islands,"77,196",1.78%
+Dominica,"65,511",−0.55%
+Bermuda,"64,459",−0.15%
+Faeroe Islands,"56,526",0.94%
+Greenland,"55,629",−0.21%
+Turks and Caicos,"47,148",0.63%
+Saint Kitts & Nevis,"46,992",0.15%
+American Samoa,"45,319",−1.54%
+Sint Maarten,"44,447",1.19%
+Northern Mariana Islands,"42,914",−1.44%
+Gibraltar,"40,867",1.85%
+Liechtenstein,"40,368",0.6%
+British Virgin Islands,"39,936",0.51%
+Monaco,"38,087",−0.66%
+Marshall Islands,"35,075",−3.33%
+San Marino,"33,605",0.1%
+Caribbean Netherlands,"31,913",1.83%
+Saint Martin,"23,898",−4.18%
+Palau,"17,614",−0.28%
+Anguilla,"14,817",0.6%
+Cook Islands,"12,826",−3.29%
+Nauru,"12,101",0.63%
+Saint Barthelemy,"11,550",1.19%
+Wallis & Futuna,"11,113",−0.72%
+Tuvalu,"9,362",−1.37%
+Saint Pierre & Miquelon,"5,513",−1.09%
+Saint Helena,"5,147",−0.96%
+Montserrat,"4,328",−0.71%
+Falkland Islands,"3,465",−0.12%
+Tokelau,"2,691",3.18%
+Niue,"1,822",0.05%
+Holy See,506,1%
